@@ -49,35 +49,35 @@
     - `@att.*.save` - Save bonus from either proficiency or fluency.
 - Tradecrafts:
   - Possible base values:
-    - `arti` - Artist.
-    - `blac` - Blacksmith.
-    - `buil` - Builder.
-    - `chef` - Chef.
-    - `lock` - Locksmith.
-    - `mari` - Mariner.
-    - `tail` - Tailor.
-    - `cour` - Courtier.
-    - `enfo` - Enforcer.
-    - `gamb` - Gambler.
-    - `innk` - Innkeeper.
-    - `peac` - Peacekeeper.
-    - `perf` - Performer.
-    - `trad` - Trader.
-    - `cart` - Cartographer.
-    - `dipl` - Diplomat.
-    - `hist` - Historian.
-    - `mess` - Messenger.
-    - `prie` - Priest.
-    - `scri` - Scribe.
-    - `teac` - Teacher.
-    - `farm` - Farmer.
-    - `herb` - Herbalist.
-    - `hunt` - Hunter.
-    - `inve` - Investigator.
-    - `mine` - Minter.
-    - `tame` - Tamer.
-    - `trac` - Tracker.
-    - `meta` - Metaphysics.
+    - `art` - Artist.
+    - `bla` - Blacksmith.
+    - `bui` - Builder.
+    - `che` - Chef.
+    - `loc` - Locksmith.
+    - `mar` - Mariner.
+    - `tai` - Tailor.
+    - `cou` - Courtier.
+    - `enf` - Enforcer.
+    - `gam` - Gambler.
+    - `inn` - Innkeeper.
+    - `pea` - Peacekeeper.
+    - `per` - Performer.
+    - `tra` - Trader.
+    - `car` - Cartographer.
+    - `dip` - Diplomat.
+    - `his` - Historian.
+    - `mes` - Messenger.
+    - `pri` - Priest.
+    - `scr` - Scribe.
+    - `tea` - Teacher.
+    - `far` - Farmer.
+    - `her` - Herbalist.
+    - `hun` - Hunter.
+    - `inv` - Investigator.
+    - `min` - Minter.
+    - `tam` - Tamer.
+    - `tra` - Tracker.
+    - `met` - Metaphysics.
   - For each of these:
     - `@tc.*` - Tradecraft check value.
     - `@tc.*.pro` - Check proficient. 1 or 0.
