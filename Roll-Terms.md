@@ -178,5 +178,6 @@
     - `atk` - Primary attack weapon.
     - `blo` - Primary block weapon.
   - For each of these:
-    - @*.dmg - Base damage.
-    - @*.weight - Weight.
+    - `@*.dmg` - Base damage.
+    - `@*.dmg.2h` - Two handed damage.
+    - `@*.weight` - Weight.
