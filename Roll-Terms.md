@@ -170,6 +170,13 @@
     - `coin` - Combination of all coins.
     - `gem` - Combination of all gemstones.
   - For each of these:
-    - `@*.num` - Number of the specified currency.
-    - `@*.val` - Value of the specified currency.
-    - `@*.weight` - Weight of the specified currency.
+    - `@money.*.num` - Number of the specified currency.
+    - `@money.*.val` - Value of the specified currency.
+    - `@money.*.weight` - Weight of the specified currency.
+- Equipment:
+  - Possible base values:
+    - `atk` - Primary attack weapon.
+    - `blo` - Primary block weapon.
+  - For each of these:
+    - @*.dmg - Base damage.
+    - @*.weight - Weight.
