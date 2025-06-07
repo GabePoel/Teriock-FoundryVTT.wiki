@@ -109,17 +109,17 @@
   - `@hack.nose` - Number of nose hacks. 0 or 1.
 - Speed:
   - Possible base values:
-    - `walk` - Walking.
-    - `diff` - Difficult terrain.
-    - `crawl` - Crawling.
-    - `swim` - Swimming.
-    - `climb` - Climbing.
-    - `hide` - Hidden.
-    - `leap.hor` - Horizontal leap.
-    - `leap.ver` - Vertical leap.
+    - `wal` - Walking.
+    - `dif` - Difficult terrain.
+    - `cra` - Crawling.
+    - `swi` - Swimming.
+    - `cli` - Climbing.
+    - `hid` - Hidden.
+    - `leh` - Horizontal leap.
+    - `lev` - Vertical leap.
     - `fly` - Flying.
     - `dig` - Digging.
-    - `dive` - Diving.
+    - `div` - Diving.
   - For each of these:
     - `@speed.*` - Speed adjustment.
     - `@speed.feet` - Number of feet you could move in a turn if moving in this way.
@@ -155,19 +155,19 @@
   - `@av0.nat` - Whether you have something overriding AV0. 1 or 0.
 - Money:
   - Possible base values:
-    - `copper` - Copper.
-    - `silver`- Silver.
-    - `gold` - Gold.
+    - `cop` - Copper.
+    - `sil`- Silver.
+    - `gol` - Gold.
     - `ent` - Ent tear amber.
-    - `fire` - Fire eye rubies.
-    - `pixie` - Pixie plum amethysts.
-    - `snow` - Snow diamonds.
-    - `dragon` - Dragon emeralds.
-    - `moon` - Moon opals.
-    - `magus` - Magus quartz.
-    - `heartstone` - Heartstone rubies.
+    - `fir` - Fire eye rubies.
+    - `pix` - Pixie plum amethysts.
+    - `sno` - Snow diamonds.
+    - `dra` - Dragon emeralds.
+    - `moo` - Moon opals.
+    - `mag` - Magus quartz.
+    - `hea` - Heartstone rubies.
     - `all` - Combination of all currency.
-    - `coin` - Combination of all coins.
+    - `coi` - Combination of all coins.
     - `gem` - Combination of all gemstones.
   - For each of these:
     - `@money.*.num` - Number of the specified currency.
@@ -180,4 +180,15 @@
   - For each of these:
     - `@*.dmg` - Base damage.
     - `@*.dmg.2h` - Two handed damage.
+    - `@*.range` - Normal range.
+    - `@*.range.short` - Short range.
     - `@*.weight` - Weight.
+    - `@*.prop.[property]` - Whether item has `[property]`. 1 or 0. The `[property]` should be in camel case with all dashes/spaces and other punctuation removed. So, "[[Master Crafted](https://wiki.teriock.com/index.php/Property:Master_Crafted)](https://wiki.teriock.com/index.php/Property:Master_Crafted)" would become `masterCrafted` and "[[Two-Handed](https://wiki.teriock.com/index.php/Property:Two-Handed)](https://wiki.teriock.com/index.php/Property:Two-Handed)" would be `twoHanded`.
+    - `@*.tier` - Presence tier item is consuming.
+    - `@*.av` - Armor value.
+    - `@*.bv` - Block value.
+    - `@*.str` - Min STR.
+    - `@*.shattered` - Whether the item is shattered. 1 or 0.
+    - `@*.dampened` - Whether the item is dampened. 1 or 0.
+    - `@*.consumable` - Whether the item is consumable. 1 or 0.
+    - `@*.quantity` - Quantity.
