@@ -102,11 +102,11 @@
 - Hacks:
   - `@hack.arm` - Number of arm hacks. 0, 1, or 2.
   - `@hack.leg` - Number of leg hacks. 0, 1, or 2.
-  - `@hack.body` - Number of body hacks. 0 or 1.
+  - `@hack.bod` - Number of body hacks. 0 or 1.
   - `@hack.eye` - Number of eye hacks. 0 or 1.
   - `@hack.ear` - Number of ear hacks. 0 or 1.
-  - `@hack.mouth` - Number of mouth hacks. 0 or 1.
-  - `@hack.nose` - Number of nose hacks. 0 or 1.
+  - `@hack.mou` - Number of mouth hacks. 0 or 1.
+  - `@hack.nos` - Number of nose hacks. 0 or 1.
 - Speed:
   - Possible base values:
     - `wal` - Walking.
