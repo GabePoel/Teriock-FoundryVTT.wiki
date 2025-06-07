@@ -1,0 +1,1 @@
+Documentation for using the Teriock game system for FoundryVTT.
