@@ -151,7 +151,7 @@
   - `@sb` - Whether you have SB. 1 or 0.
   - `@av0` - Attack AV0 bonus. 2 if it's AV0. 0 otherwise.
   - `@av0.wep` - Whether the weapon is AV0. 1 or 0.
-  - `@av0.abb` - Whether the ability used is AV0. 1 or 0.
+  - `@av0.abi` - Whether the ability used is AV0. 1 or 0.
   - `@av0.nat` - Whether you have something overriding AV0. 1 or 0.
 - Money:
   - Possible base values:
